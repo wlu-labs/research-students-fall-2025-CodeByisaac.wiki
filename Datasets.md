@@ -1,4 +1,3 @@
-## Datasets
 ### GridStatus API - live grid data (real-time electricity supply, demand and pricing data).<br>
    link1 (overview)- https://opensource.gridstatus.io/en/latest/ <br>
    link2 (Live dashboard + Price California) - https://www.gridstatus.io/live/caiso  
