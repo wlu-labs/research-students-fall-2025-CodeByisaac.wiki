@@ -4,7 +4,7 @@
 
 
 ### EV Dataset Paper - Large scale user behavior
-  #### Title: A dataset for multi-faceted analysis of electric vehicle charging transactions
+Title: A dataset for multi-faceted analysis of electric vehicle charging transactions
 | Aspect | Details |
 |---|---|
 | Problem Addressed | Existing EV charging datasets are too small, limited scope, or experimental, making it difficult to model real world EV charging behavior, schedule charging/discharging, or design personalized/grid aware solutions. | 
@@ -13,5 +13,5 @@
 | Limitations & Open Questions | Data is from a single commercial operator; No real-time electricity pricing or grid load data included; No feedback on user preferences or charging satisfaction |
 | Relevance to Project | WHEN: Arrival/departure trends help identify optimal V2G scheduling; ROI: Frequent charging & idle time insights help maximize financial return from V2G |
 
-#### Citaition
+Citaition<br>
 Baek, K., Lee, E. & Kim, J. A dataset for multi-faceted analysis of electric vehicle charging transactions. Sci Data 11, 262 (2024). https://doi.org/10.1038/s41597-024-02942-9
