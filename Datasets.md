@@ -6,7 +6,7 @@ relevant features for my project:<br>
 Electricity pricing - realtime_lmp, dayahead_lmp (for when to v2g)<br>
 Grid demand - current_load, forecast (for when grid needs power support)
 
-currently writing a script to get real electricity pricing and grid demand data for temporal optimization:<br>
+wrote script to get real electricity pricing and grid demand data for temporal optimization:<br>
 gridstatus_setup.py
 - Connects to multiple grid ISOs (CAISO, PJM, ERCOT, NYISO)
 - Downloads 7 days of real time pricing data
@@ -15,6 +15,7 @@ gridstatus_setup.py
 - Automatically identify optimal V2G hours (when prices are high + demand is high)
 - Calculates potential revenue from V2G operations
 
+Created EDA Notebook for data understanding for V2G project
 
   
 
