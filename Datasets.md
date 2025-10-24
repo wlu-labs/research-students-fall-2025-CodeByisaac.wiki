@@ -47,10 +47,7 @@ Optimal V2G Schedule tells us what to do each hour. Charge when prices are low, 
 1. **WHEN (Temporal)**: Clear peak pricing hours identified
 2. **WHY (Grid Intelligence)**: High demand correlates with high prices
 3. **ROI (Financial)**: Positive revenue potential demonstrated
-4. **WHO (Personalization)**: Need user behavior data next
-
-
-  
+4. **WHO (Personalization)**: EV User behaviour Patterns(from Nature paper)  
 
 
 ### EV Dataset Paper - Large scale user behavior
