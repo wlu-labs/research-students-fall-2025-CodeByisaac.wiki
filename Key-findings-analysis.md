@@ -33,7 +33,3 @@ Monthly revenue: $36-45 per vehicle<br>
 - 91% charge weekly or more
 - Key pattern: Evening arrival -> Morning departure(Perfect for V2G)
 - Idle time insight: Cars stay connected post-charging= V2G opportunity
-
-#### Integration Insight:
-**V2G Scheduling framework** that implements WHEN/WHY/WHO decisions based on real CAISO data.<br>
-This will show how intelligent scheduler makes decisions at different times of the day.
