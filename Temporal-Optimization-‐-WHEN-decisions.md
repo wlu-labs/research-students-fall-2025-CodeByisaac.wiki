@@ -1,3 +1,4 @@
+#### Temporal Optimizer Implementation
 Goal: Intelligent WHEN decisions to Arsalan's power predictions
 - Using Pricing patterns to build decision engine
 - Decision logic: should we run V2G right now based on price/demand?
