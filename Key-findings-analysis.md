@@ -38,3 +38,15 @@ Monthly revenue: $36-45 per vehicle<br>
 - 91% charge weekly or more
 - Key pattern: Evening arrival -> Morning departure(Perfect for V2G)
 - Idle time insight: Cars stay connected post-charging= V2G opportunity
+
+#### V2G Scheduler:
+<img width="573" height="355" alt="image" src="https://github.com/user-attachments/assets/810c349a-676a-49c1-af3e-725f4b410cac" />
+
+This is the actionable output:
+- Green = CHARGE(low price, low demand)
+- Orange = HOLD(neutral conditions)
+- RED = V2G DISCHARGE(high price, high demand)
+- Simple, automatable, profitable <br>
+This is becomes the input to my temporal optimizer
+
+
