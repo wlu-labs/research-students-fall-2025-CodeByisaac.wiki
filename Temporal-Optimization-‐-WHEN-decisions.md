@@ -1,5 +1,5 @@
 #### Temporal Optimizer Implementation
-Goal: Intelligent WHEN decision moment for V2G
+Goal: Intelligent WHEN decision engine for V2G
 - Using Pricing patterns to build decision engine
 - Decision logic: should we run V2G right now based on price/demand?
 - Integrates BEFORE Arsalan's AI prediction
