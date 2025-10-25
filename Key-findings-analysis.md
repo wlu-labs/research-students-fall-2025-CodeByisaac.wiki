@@ -1,6 +1,8 @@
 ### Key findings analysis
 
 #### WHEN Component:
+<img width="1121" height="728" alt="image" src="https://github.com/user-attachments/assets/30980da5-6364-479d-835a-78546936274f" />
+
 Optimal V2G Discharge Window: 5pm-10pm(Hours 17-22)
 - clear 6-hour window for maximum profit
 - $4.61 daily revenue per vehicle
@@ -10,12 +12,15 @@ This means grid will PAY YOU to consume electricity during surplus;<br>
 Huge opportunity for buy-low, sell-high strategy
 
 #### WHY Component:
+<img width="1096" height="649" alt="image" src="https://github.com/user-attachments/assets/d360e28c-b63a-41df-a3a5-9369eca08b2a" />
 Grid Stress Hours: 4pm-9pm (Hours 16-21)
 - Peak demand: 31,383 MW (24% above average)
 - Perfect alignment with pricing peaks
 - Grid genuinely needs V2G support during these hours
 
-#### ROI component:
+#### V2G Revenue Opportunities - ROI component:
+<img width="1101" height="731" alt="image" src="https://github.com/user-attachments/assets/cdd13d89-4b70-41c4-b9d5-34504b476b7a" />
+
 Buy-Low, Sell-High Opportunity:
 Charge at: -$26.17/MWh (grid pays you)<br>
 Discharge at: $154.47/MWh (you get paid)<br>
