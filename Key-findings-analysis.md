@@ -32,7 +32,11 @@ Realistic profit (accounting for losses): $1.20-1.50/day<br>
 Monthly revenue: $36-45 per vehicle<br>
 
 
-#### WHO component:
+#### WHO component (User Behavior Analysis):
+Nature EV Dataset Analysis
+Dataset: 72,856 sessions from 2,238 users and 2,119 chargers
+Source: Nature Scientific Data 2024
+
 - 4 user types identified: Brief evening, overnight, irregular, frequent
 - Average charging frequency: Every 3.43 days
 - 91% charge weekly or more
