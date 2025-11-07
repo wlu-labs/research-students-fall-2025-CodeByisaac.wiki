@@ -36,12 +36,25 @@ Monthly revenue: $36-45 per vehicle<br>
 Nature EV Dataset Analysis
 Dataset: 72,856 sessions from 2,238 users and 2,119 chargers
 Source: Nature Scientific Data 2024
+<img width="1101" height="731" alt="image" src="https://github.com/user-attachments/assets/c330cbf8-197e-4f69-b805-3230d6216060" />
+
 
 - 4 user types identified: Brief evening, overnight, irregular, frequent
 - Average charging frequency: Every 3.43 days
 - 91% charge weekly or more
 - Key pattern: Evening arrival -> Morning departure(Perfect for V2G)
 - Idle time insight: Cars stay connected post-charging= V2G opportunity
+
+finding analysis:
+1. Peak Arrival Hours Identified: 15-20(3PM - 8PM)
+* Most common : 18:00 (6,512 sessions = 8.9% of all sessions)
+* These are prime V2G discharge windows
+2. User Clusters Identified
+* Afternoon chargers: 61.7% (largest group)
+* Evening chargers: 21.7% (prime V2G candidates)
+* Morning chargers: 15.7%
+* Night chargers: 0.9%
+
 
 #### V2G Scheduler:
 <img width="573" height="355" alt="image" src="https://github.com/user-attachments/assets/810c349a-676a-49c1-af3e-725f4b410cac" />
