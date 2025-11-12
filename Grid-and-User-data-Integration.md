@@ -48,7 +48,7 @@ Grid Data Summary:<br>
    Avg discharge/session: 8.7 kWh<br>
    Revenue/V2G session: $0.29<br>
 
-CONSERVATIVE REVENUE:
+CONSERVATIVE REVENUE: <br>
    Total annual revenue: $1,089.92<br>
    Revenue per user/year: $0.47<br>
    Revenue per user/month: $0.04<br>
