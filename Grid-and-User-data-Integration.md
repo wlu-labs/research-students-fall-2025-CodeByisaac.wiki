@@ -31,6 +31,8 @@ Grid Data Summary:<br>
       → Grid priority - V2G if users willing
 <img width="615" height="386" alt="Screenshot From 2025-11-07 17-41-36" src="https://github.com/user-attachments/assets/03aae56c-5134-4d03-b5e3-91050995ce14" />
 
+<img width="601" height="641" alt="Screenshot From 2025-11-14 09-37-32" src="https://github.com/user-attachments/assets/2b1de4fa-cccd-4e27-925b-f11d4ade1ae4" />
+
 
  REALISTIC REVENUE POTENTIAL...
 ======================================================================
